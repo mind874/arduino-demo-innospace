@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PressureValveDashboard.Core", "src\PressureValveDashboard.Core\PressureValveDashboard.Core.csproj", "{9EC0A190-BAD0-4B7D-9CAA-286FDD807401}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PressureValveDashboard.App", "src\PressureValveDashboard.App\PressureValveDashboard.App.csproj", "{F2027F9F-2A51-4E10-AAD9-5B72FD79E123}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PressureValveDashboard.Core.Tests", "tests\PressureValveDashboard.Core.Tests\PressureValveDashboard.Core.Tests.csproj", "{48713EA3-1046-4A5A-A852-9E7379061C9B}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {9EC0A190-BAD0-4B7D-9CAA-286FDD807401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {9EC0A190-BAD0-4B7D-9CAA-286FDD807401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {9EC0A190-BAD0-4B7D-9CAA-286FDD807401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {9EC0A190-BAD0-4B7D-9CAA-286FDD807401}.Release|Any CPU.Build.0 = Release|Any CPU
+    {F2027F9F-2A51-4E10-AAD9-5B72FD79E123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {F2027F9F-2A51-4E10-AAD9-5B72FD79E123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {F2027F9F-2A51-4E10-AAD9-5B72FD79E123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {F2027F9F-2A51-4E10-AAD9-5B72FD79E123}.Release|Any CPU.Build.0 = Release|Any CPU
+    {48713EA3-1046-4A5A-A852-9E7379061C9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {48713EA3-1046-4A5A-A852-9E7379061C9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {48713EA3-1046-4A5A-A852-9E7379061C9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {48713EA3-1046-4A5A-A852-9E7379061C9B}.Release|Any CPU.Build.0 = Release|Any CPU
+  EndGlobalSection
+  GlobalSection(SolutionProperties) = preSolution
+    HideSolutionNode = FALSE
+  EndGlobalSection
+EndGlobal
